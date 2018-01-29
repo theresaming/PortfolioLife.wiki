@@ -1,5 +1,5 @@
 ## Shell Commands for MySQL
-Login: `mysql -uroot --password`  
+Login from your machine: `mysql -h 67.205.168.129 -u jd -p`  
 You’ll be prompted for a password; it’s `jd2018`  
 
 Show Databases: `SHOW DATABASES;`  
