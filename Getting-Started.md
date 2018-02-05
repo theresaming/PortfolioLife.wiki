@@ -1,0 +1,13 @@
+# Get pip for OS X:
+`sudo easy_install pip`
+
+# Get requirements:
+`cd repo`
+`pip install -r requirements.txt`
+
+# Run flask app:
+## Debug mode:
+`export FLASK_DEBUG=1`
+
+## Run webapp
+`FLASK_APP=app.py flask run`
