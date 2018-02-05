@@ -2,7 +2,7 @@
 `sudo easy_install pip`
 
 # Get requirements:
-`cd repo`
+`cd PortfolioLife/flask`
 
 `pip install -r requirements.txt`
 
