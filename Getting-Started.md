@@ -16,3 +16,6 @@
 
 ## Install Golang
 https://golang.org/dl/
+
+## To test your install
+`cd PortfolioLife/server && go run main.go`
