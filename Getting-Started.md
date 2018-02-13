@@ -11,14 +11,8 @@
 `export FLASK_DEBUG=1`
 
 ## Run webapp
-`FLASK_APP=app.py flask run`
-
-or
-
-`set FLASK_APP=app.py`
-
-`flask run`
-
+as for right now: 
+`sh run.sh`
 
 ## Install Golang
 https://golang.org/dl/
