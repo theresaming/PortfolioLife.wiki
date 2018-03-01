@@ -13,6 +13,7 @@
 ## Run webapp
 as for right now: 
 `sh run.sh`
+or `FLASK_APP=app.py flask run`
 
 ## Install Golang
 https://golang.org/dl/
